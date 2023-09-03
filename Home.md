@@ -4,4 +4,4 @@ KU Polls Project documents.
 * [[Requirements]]
 * [[Development Plan]]
 * [[Iteration 1 Plan]]
-* [[Task Board]]
+* [[Task Board]](https://github.com/users/Jobdaiyoung/projects/2)
