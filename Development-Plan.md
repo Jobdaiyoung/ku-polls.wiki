@@ -41,6 +41,9 @@ At the start of each iteration, the project pland and project requirements are r
 |:---------:|-----------|
 |     1     | Application displays a list of active polls and allows voting on each poll. |
 |           | Application shows total "votes" for each choice in a poll. The results are persistent across restarts. |
+|     2     | Polls have both end date and published date.|
+|           | User navigate between page easily. |
+|           | Sensitive setting data is externalized. |
 
 ## Technology and Tools
 
