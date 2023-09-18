@@ -14,4 +14,4 @@ Adding an end dates for polls, enhancing both navigation and page layouts, exter
 3. Setting is externalized. 
 
 ## Tasks
-All tasks were recorded on the [Project Board for Iteration 1](https://github.com/users/Jobdaiyoung/projects/2/views/7).
+All tasks were recorded on the [Project Board for Iteration 2](https://github.com/users/Jobdaiyoung/projects/2/views/7).
