@@ -44,6 +44,8 @@ At the start of each iteration, the project pland and project requirements are r
 |     2     | Polls have both end date and published date.|
 |           | User navigate between page easily. |
 |           | Sensitive setting data is externalized. |
+|     3     | Users can log in and log out. |
+|           | Logged-in users can vote, with a limit of one vote per poll. Users can change their vote on a poll. |
 
 ## Technology and Tools
 
