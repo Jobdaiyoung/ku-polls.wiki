@@ -1,4 +1,4 @@
-##Domain model
+## Domain model
 
 ![](https://cdn.discordapp.com/attachments/1154857252440784949/1154857306488578109/UML_class-3.png)
 
@@ -9,7 +9,7 @@ The image shows the project's domain model, comprising four key entities:
 * Vote: The selection made by a user from the provided choices.
 * User: An individual with an account, eligible to participate in the voting process.
 
-##Relationships
+## Relationships
 * Question: Each question can have multiple choices, with a one-to-many relationship.
 * Choice: Each choice is belong to only one question.
 * Vote: A Vote connects a User to a Choice, indicating their selection.
