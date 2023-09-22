@@ -1,5 +1,5 @@
 ##Domain model
-![Uploading UML class-3.png…]()
+![Domain model](UML class-3.png)
 The image shows the project's domain model, comprising four key entities:
 
 *  Question: A query presented to users for their responses, featuring specific start and end dates.
