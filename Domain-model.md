@@ -1,5 +1,7 @@
 ##Domain model
-![Domain model](downloads/UML class-3.png)
+
+![Domain model](../Downloads/UML class-3.png)
+
 The image shows the project's domain model, comprising four key entities:
 
 *  Question: A query presented to users for their responses, featuring specific start and end dates.
