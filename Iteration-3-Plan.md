@@ -12,4 +12,4 @@ Implementing authentication for the app allows users to cast a single vote per p
 2. Logged-in users can vote, with a limit of one vote per poll. Users can change their vote on a poll.
 
 ## Tasks
-All tasks were recorded on the [Project Board for Iteration 2](https://github.com/users/Jobdaiyoung/projects/2/views/7).
+All tasks were recorded on the [Project Board for Iteration 3](https://github.com/users/Jobdaiyoung/projects/2/views/9).
