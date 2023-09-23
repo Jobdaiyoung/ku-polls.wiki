@@ -46,6 +46,8 @@ At the start of each iteration, the project pland and project requirements are r
 |           | Sensitive setting data is externalized. |
 |     3     | Users can log in and log out. |
 |           | Logged-in users can vote, with a limit of one vote per poll. Users can change their vote on a poll. |
+|     4     | Providing an installation guide. |
+|           | Create a Release and Tag on GitHub. |
 
 ## Technology and Tools
 
