@@ -1,6 +1,6 @@
 ## Domain model
 
-![](https://cdn.discordapp.com/attachments/1154857252440784949/1154857306488578109/UML_class-3.png)
+![](https://cdn.discordapp.com/attachments/1137764268746485761/1158649809838800907/UML_class-3.png?ex=651d0439&is=651bb2b9&hm=97392550c7c2ab24123499fa685d827845a5d308240fad4bf74de8b7e2841259&)
 
 The image shows the project's domain model, comprising four key entities:
 
